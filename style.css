@@ -1,0 +1,24 @@
+body
+{
+    background-color: #222; 
+    display: flex; 
+    justify-content: center; 
+    align-items: center; 
+    height: 100vh;
+}
+
+.polaroid{
+    width: 300px;
+    padding: 15px;
+    padding-bottom: 60px;
+    box-shadow: 10px 20px rgba(0, 0, 0, 0.5);
+    transform: rotate(-5deg);
+    text-align: center;
+    font-family: monospace;
+}
+
+.polaroid img{
+    width: 100%;
+    height: block;  
+}
+
